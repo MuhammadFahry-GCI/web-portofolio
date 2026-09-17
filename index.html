@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio - Junior Software Engineer</title>
+    <meta name="description"
+        content="Portfolio Muhammad Fa'hriyansah — Junior Software Engineer. Web, desktop, dan full‑stack projects. Hubungi untuk kolaborasi.">
+    <link rel="icon" href="gg.png">
     <style>
         * {
             margin: 0;
@@ -13,14 +16,19 @@
         }
 
         :root {
-            --primary: #6366f1;
-            --primary-dark: #4f46e5;
-            --secondary: #8b5cf6;
-            --accent: #ec4899;
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --text-primary: #f1f5f9;
-            --text-secondary: #94a3b8;
+            --primary: #06b6d4;
+            /* teal-cyan */
+            --primary-dark: #0891b2;
+            --secondary: #10b981;
+            /* green */
+            --accent: #f97316;
+            /* orange */
+            --bg-dark: #071425;
+            /* deep navy/teal */
+            --bg-card: #0f2a2b;
+            /* dark card */
+            --text-primary: #e6fffb;
+            --text-secondary: #9ca3af;
         }
 
         body {
@@ -38,7 +46,7 @@
             top: 0;
             left: 0;
             z-index: -1;
-            background: linear-gradient(125deg, #0f172a 0%, #1e1b4b 50%, #1e293b 100%);
+            background: linear-gradient(125deg, var(--bg-dark) 0%, rgba(8, 145, 178, 0.06) 50%, var(--bg-card) 100%);
         }
 
         .bg-animation::before {
@@ -46,7 +54,7 @@
             position: absolute;
             width: 200%;
             height: 200%;
-            background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, transparent 50%);
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.08) 0%, transparent 50%);
             animation: rotate 20s linear infinite;
         }
 
@@ -68,7 +76,7 @@
             width: 100%;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid rgba(99, 102, 241, 0.2);
+            border-bottom: 1px solid rgba(6, 182, 212, 0.12);
             transition: all 0.3s;
         }
 
@@ -180,10 +188,10 @@
             height: 100%;
             border-radius: 50%;
             object-fit: cover;
-            border: 5px solid rgba(99, 102, 241, 0.3);
-            box-shadow: 0 20px 60px rgba(99, 102, 241, 0.4);
+            border: 5px solid rgba(6, 182, 212, 0.22);
+            box-shadow: 0 20px 60px rgba(6, 182, 212, 0.28);
             transition: all 0.3s;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(16, 185, 129, 0.08));
             display: flex;
             align-items: center;
             justify-content: center;
@@ -193,7 +201,7 @@
 
         .profile-image:hover {
             transform: scale(1.05) rotate(5deg);
-            box-shadow: 0 25px 70px rgba(99, 102, 241, 0.5);
+            box-shadow: 0 25px 70px rgba(6, 182, 212, 0.4);
             border-color: var(--primary);
         }
 
@@ -213,7 +221,7 @@
             align-items: center;
             justify-content: center;
             border: 4px solid var(--bg-dark);
-            box-shadow: 0 5px 20px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 5px 20px rgba(6, 182, 212, 0.28);
             animation: pulse 2s infinite;
         }
 
@@ -283,12 +291,12 @@
         .btn-primary {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             color: white;
-            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 10px 30px rgba(6, 182, 212, 0.18);
         }
 
         .btn-primary:hover {
             transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 15px 40px rgba(6, 182, 212, 0.24);
         }
 
         .btn-secondary {
@@ -298,7 +306,7 @@
         }
 
         .btn-secondary:hover {
-            background: rgba(99, 102, 241, 0.1);
+            background: rgba(6, 182, 212, 0.06);
             transform: translateY(-3px);
         }
 
@@ -314,8 +322,8 @@
             width: 50px;
             height: 50px;
             border-radius: 12px;
-            background: rgba(99, 102, 241, 0.1);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            background: rgba(6, 182, 212, 0.06);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -327,7 +335,7 @@
             background: var(--primary);
             color: white;
             transform: translateY(-5px) rotate(5deg);
-            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 10px 25px rgba(6, 182, 212, 0.24);
         }
 
         .section {
@@ -368,7 +376,7 @@
             backdrop-filter: blur(10px);
             padding: 2.5rem;
             border-radius: 20px;
-            border: 1px solid rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             transition: all 0.3s;
             position: relative;
             overflow: hidden;
@@ -381,7 +389,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.06), rgba(16, 185, 129, 0.05));
             opacity: 0;
             transition: opacity 0.3s;
         }
@@ -389,7 +397,7 @@
         .skill-card:hover {
             transform: translateY(-10px);
             border-color: var(--primary);
-            box-shadow: 0 20px 50px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 20px 50px rgba(6, 182, 212, 0.16);
         }
 
         .skill-card:hover::before {
@@ -421,17 +429,17 @@
         }
 
         .skill-tag {
-            background: rgba(99, 102, 241, 0.15);
+            background: rgba(6, 182, 212, 0.08);
             padding: 0.6rem 1.2rem;
             border-radius: 8px;
             font-size: 0.9rem;
             color: var(--text-primary);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             transition: all 0.3s;
         }
 
         .skill-tag:hover {
-            background: rgba(99, 102, 241, 0.25);
+            background: rgba(6, 182, 212, 0.18);
             transform: scale(1.05);
         }
 
@@ -446,7 +454,7 @@
             backdrop-filter: blur(10px);
             border-radius: 20px;
             overflow: hidden;
-            border: 1px solid rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             transition: all 0.4s;
             position: relative;
         }
@@ -454,13 +462,13 @@
         .project-card:hover {
             transform: translateY(-10px);
             border-color: var(--primary);
-            box-shadow: 0 25px 60px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 25px 60px rgba(6, 182, 212, 0.18);
         }
 
         .project-image {
             width: 100%;
             height: 220px;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.08), rgba(16, 185, 129, 0.06));
             display: flex;
             align-items: center;
             justify-content: center;
@@ -519,19 +527,19 @@
         }
 
         .tech-badge {
-            background: rgba(99, 102, 241, 0.15);
+            background: rgba(6, 182, 212, 0.08);
             padding: 0.4rem 1rem;
             border-radius: 6px;
             font-size: 0.85rem;
             color: var(--primary);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            border: 1px solid rgba(6, 182, 212, 0.12);
         }
 
         .project-link {
             display: block;
             padding: 0.8rem;
-            background: rgba(99, 102, 241, 0.1);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            background: rgba(6, 182, 212, 0.06);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             border-radius: 10px;
             color: var(--primary);
             text-decoration: none;
@@ -558,13 +566,13 @@
             border-radius: 12px;
             padding: 1.5rem;
             transition: all 0.3s;
-            border: 1px solid rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(6, 182, 212, 0.12);
         }
 
         .card:hover {
             transform: translateY(-5px);
             border-left: 4px solid var(--primary);
-            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 10px 30px rgba(6, 182, 212, 0.16);
         }
 
         .card h3 {
@@ -589,7 +597,7 @@
             backdrop-filter: blur(10px);
             padding: 3rem;
             border-radius: 20px;
-            border: 1px solid rgba(99, 102, 241, 0.2);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             max-width: 800px;
             margin: 0 auto;
         }
@@ -617,7 +625,7 @@
             width: 100%;
             padding: 1rem;
             background: rgba(15, 23, 42, 0.5);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            border: 1px solid rgba(6, 182, 212, 0.12);
             border-radius: 10px;
             color: var(--text-primary);
             font-family: inherit;
@@ -628,7 +636,7 @@
         .form-group textarea:focus {
             outline: none;
             border-color: var(--primary);
-            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+            box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.08);
         }
 
         .form-group textarea {
@@ -647,12 +655,12 @@
             font-weight: 700;
             cursor: pointer;
             transition: all 0.3s;
-            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+            box-shadow: 0 10px 30px rgba(6, 182, 212, 0.18);
         }
 
         .submit-btn:hover:not(:disabled) {
             transform: translateY(-3px);
-            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 15px 40px rgba(6, 182, 212, 0.24);
         }
 
         .submit-btn:disabled {
@@ -702,7 +710,7 @@
             backdrop-filter: blur(20px);
             text-align: center;
             padding: 3rem 2rem;
-            border-top: 1px solid rgba(99, 102, 241, 0.2);
+            border-top: 1px solid rgba(6, 182, 212, 0.12);
             color: var(--text-secondary);
         }
 
@@ -738,7 +746,7 @@
                 padding: 2rem;
                 gap: 1.5rem;
                 transition: right 0.3s ease;
-                border-left: 1px solid rgba(99, 102, 241, 0.2);
+                border-left: 1px solid rgba(6, 182, 212, 0.12);
                 box-shadow: -10px 0 30px rgba(0, 0, 0, 0.3);
             }
 
@@ -840,7 +848,7 @@
     <header id="header">
         <nav>
             <div class="logo">
-                <img src="gg.png" alt="Logo">
+                <img src="gg.png" alt="Muhammad Fa'hriyansah Logo">
             </div>
             <div class="menu-toggle" onclick="toggleMenu()">
                 <span></span>
@@ -853,6 +861,7 @@
                 <li><a href="#project">Project</a></li>
                 <li><a href="#pendidikan">Pendidikan</a></li>
                 <li><a href="#pengalaman">Pengalaman</a></li>
+                <li><a href="resume.pdf" download>Resume</a></li>
                 <li><a href="#kontak">Kontak</a></li>
             </ul>
         </nav>
@@ -883,6 +892,7 @@
                     </svg>
                 </a>
                 <a href="#kontak" class="btn-secondary">Hubungi Saya</a>
+                <a href="resume.pdf" download class="btn-secondary">Unduh Resume</a>
             </div>
             <div class="social-links">
                 <a href="https://github.com/MuhammadFahry-GCI" target="_blank" class="social-link">
@@ -1016,37 +1026,35 @@
                 </div>
             </div>
 
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">🛒</div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3>Sistem E-Commerce</h3>
-                            <p class="project-category">Laravel Web Application</p>
-                        </div>
+            <div class="project-card">
+                <div class="project-image">🛒</div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3>Sistem E-Commerce</h3>
+                        <p class="project-category">Laravel Web Application</p>
+                    </div>
 
-                        <p class="project-description">
-                            TechYappers merupakan aplikasi e-commerce sederhana yang dibangun menggunakan Laravel
-                            untuk mendukung proses jual beli online secara efisien.
-                            Sistem ini menyediakan fitur manajemen produk, keranjang belanja,
-                            transaksi pembayaran, serta pengelolaan pesanan dengan antarmuka yang
-                            modern dan responsif.
-                        </p>
+                    <p class="project-description">
+                        TechYappers merupakan aplikasi e-commerce sederhana yang dibangun menggunakan Laravel
+                        untuk mendukung proses jual beli online secara efisien.
+                        Sistem ini menyediakan fitur manajemen produk, keranjang belanja,
+                        transaksi pembayaran, serta pengelolaan pesanan dengan antarmuka yang
+                        modern dan responsif.
+                    </p>
 
-                        <div class="project-tech">
-                            <span class="tech-badge">Laravel</span>
-                            <span class="tech-badge">MySQL</span>
-                            <span class="tech-badge">Midtrans</span>
-                            <span class="tech-badge">Blade</span>
-                            <span class="tech-badge">Tailwind CSS</span>
-                        </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Laravel</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">Midtrans</span>
+                        <span class="tech-badge">Blade</span>
+                        <span class="tech-badge">Tailwind CSS</span>
+                    </div>
 
-                        <div class="project-links">
-                            <a href="https://github.com/MuhammadFahry-GCI/web-e-commerce.git" target="_blank"
-                                class="project-link">
-                                GitHub →
-                            </a>
-                        </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MuhammadFahry-GCI/web-e-commerce.git" target="_blank"
+                            class="project-link">
+                            GitHub →
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1107,7 +1115,7 @@
         </div>
         <div class="edu-exp-grid">
             <div class="card">
-                <h3>Junior Software Engginer(NOXEI executive)</h3>
+                <h3>Junior Software Engginer(NOXEI CORPORATION INTERNATIONAL)</h3>
                 <span>2025 - Sekarang</span>
                 <p>Mengerjakan proyek pembuatan website portofolio, landing page bisnis, dan sistem UI interaktif untuk
                     klien lokal.</p>
