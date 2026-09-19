@@ -246,6 +246,7 @@
             font-weight: 900;
             margin-bottom: 1.5rem;
             background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #ec4899 100%);
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: fadeInUp 1s ease 0.2s both;
@@ -353,6 +354,7 @@
             font-size: 3rem;
             font-weight: 800;
             background: linear-gradient(135deg, var(--primary), var(--secondary));
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 1rem;
@@ -728,9 +730,18 @@
 
         /* RESPONSIVE DESIGN */
         @media (max-width: 768px) {
+            header {
+                padding: 0.75rem 0;
+            }
+
+            nav {
+                padding: 0 1rem;
+            }
+
             .menu-toggle {
                 display: flex;
                 z-index: 1001;
+                padding: 0.5rem;
             }
 
             .nav-links {
@@ -755,23 +766,42 @@
             }
 
             .hero {
-                padding: 7rem 1.5rem 3rem;
+                min-height: auto;
+                padding: 7.5rem 1rem 4rem;
             }
 
             .hero h1 {
-                font-size: 2.8rem;
+                font-size: clamp(2.1rem, 9vw, 2.8rem);
+                line-height: 1.1;
+                overflow-wrap: anywhere;
             }
 
             .hero .subtitle {
-                font-size: 1.3rem;
+                font-size: clamp(1.05rem, 4.5vw, 1.3rem);
+                line-height: 1.4;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+                line-height: 1.7;
+                margin-bottom: 2rem;
             }
 
             .section {
-                padding: 4rem 1.5rem;
+                width: 100%;
+                padding: 4rem 1rem;
             }
 
             .section-title {
-                font-size: 2.2rem;
+                font-size: clamp(1.8rem, 8vw, 2.2rem);
+            }
+
+            .section-header {
+                margin-bottom: 2.5rem;
+            }
+
+            .section-subtitle {
+                font-size: 1rem;
             }
 
             .cta-buttons {
@@ -787,7 +817,41 @@
 
             .projects-grid,
             .skills-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1.25rem;
+            }
+
+            .skill-card,
+            .project-content {
+                padding: 1.5rem;
+            }
+
+            .project-card,
+            .skill-card,
+            .card,
+            .contact-form {
+                border-radius: 14px;
+            }
+
+            .project-header h3,
+            .skill-card h3 {
+                font-size: 1.3rem;
+            }
+
+            .skill-tags,
+            .project-tech {
+                gap: 0.5rem;
+            }
+
+            .skill-tag,
+            .tech-badge {
+                padding: 0.5rem 0.75rem;
+            }
+
+            .social-links {
+                gap: 0.75rem;
+                flex-wrap: wrap;
+                margin-top: 2rem;
             }
 
             .contact-form {
@@ -810,7 +874,7 @@
 
         @media (max-width: 480px) {
             .hero h1 {
-                font-size: 2.2rem;
+                font-size: clamp(1.9rem, 10vw, 2.2rem);
             }
 
             .hero .subtitle {
@@ -831,12 +895,23 @@
             }
 
             .skill-card,
-            .project-card {
+            .project-card,
+            .card {
                 padding: 1.5rem;
             }
 
             .contact-form {
-                padding: 1.5rem;
+                padding: 1.25rem;
+            }
+
+            .project-content {
+                padding: 1.25rem;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                padding: 0.9rem 1.25rem;
+                font-size: 1rem;
             }
         }
     </style>
